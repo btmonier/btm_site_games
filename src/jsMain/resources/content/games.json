@@ -1,0 +1,57 @@
+{
+    "games": [
+        {
+            "metadata": {
+                "title": "Placeholder Game 1",
+                "slug": "placeholder-game-1",
+                "date": "2026-02-11",
+                "tags": [
+                    "puzzle",
+                    "casual",
+                    "browser"
+                ],
+                "status": "Coming Soon",
+                "technology": "Kotlin/JS"
+            },
+            "content": {
+                "description": "A fun puzzle game that challenges your problem-solving skills. More details coming soon!",
+                "features": [
+                    "Browser-based gameplay",
+                    "Multiple difficulty levels",
+                    "Score tracking"
+                ],
+                "controls": [
+                    "**Mouse** - Click to interact",
+                    "**Keyboard** - Arrow keys to navigate"
+                ]
+            }
+        },
+        {
+            "metadata": {
+                "title": "Placeholder Game 2",
+                "slug": "placeholder-game-2",
+                "date": "2026-02-11",
+                "tags": [
+                    "strategy",
+                    "arcade",
+                    "browser"
+                ],
+                "status": "Coming Soon",
+                "technology": "Kotlin/JS"
+            },
+            "content": {
+                "description": "An exciting strategy game where you build and manage your own virtual world. Stay tuned for updates!",
+                "features": [
+                    "Real-time strategy mechanics",
+                    "Resource management",
+                    "Procedurally generated levels"
+                ],
+                "controls": [
+                    "**Mouse** - Click and drag to interact",
+                    "**WASD** - Camera movement",
+                    "**Space** - Pause/Resume"
+                ]
+            }
+        }
+    ]
+}
